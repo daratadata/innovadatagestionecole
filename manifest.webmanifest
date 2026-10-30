@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "InnovaData Gestion École",
+  "short_name": "Gestion École",
+  "description": "Gestion d'école primaire et secondaire : inscriptions, scolarité, reçus, notes, bulletins, dépenses et rapports.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F7FC",
+  "theme_color": "#1E4FA8",
+  "categories": ["education", "business", "productivity"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Tableau de bord", "short_name": "Accueil", "url": "./#dash"},
+    {"name": "Paiements", "short_name": "Paiements", "url": "./#pay"},
+    {"name": "Notes et bulletins", "short_name": "Notes", "url": "./#nt"}
+  ]
+}
