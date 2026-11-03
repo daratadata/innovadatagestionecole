@@ -1,5 +1,5 @@
 // Service worker InnovaData Gestion École — changer VERSION à chaque nouvelle livraison
-const VERSION='idep-2026-10-v9';
+const VERSION='idep-2026-10-v10';
 const FILES=['./','index.html','manifest.webmanifest','xlsx.full.min.js','qrcode.js','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FILES)))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==VERSION).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
